@@ -1,0 +1,5 @@
+cd cargoconnect-project
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit - CargoConnect MVP"
